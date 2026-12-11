@@ -1,4 +1,4 @@
-import TetrisGame from "tetris-game-m2n";
+import { SnakeGame } from 'snake-game-m2n';
 
 function App() {
   return (
@@ -17,10 +17,13 @@ function App() {
         color: '#fff'
       }}
     >
-      <TetrisGame
+      <SnakeGame
         width={500}
         height={500}
         setting="on"
+        snakeHeadColor="#4ade80"
+        snakeBodyColor="#22c55e"
+        bgOpacity={0.9}
         onScoreChange={(score, level) => console.log('Score:', score, 'Level:', level)}
       />
     </div>
